@@ -1,0 +1,91 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ================================
+# Virtual Environments
+# ================================
+venv/
+.venv/
+env/
+ENV/
+conda-env/
+pythonenv/
+
+# ================================
+# OS / Editor
+# ================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+
+# ================================
+# Model / ML Artifacts
+# ================================
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# ================================
+# Audio Files (Generated & Uploaded)
+# ================================
+outputs/
+references/
+*.wav
+*.mp3
+*.flac
+
+# ================================
+# Hugging Face / Transformers Cache
+# ================================
+.cache/
+.huggingface/
+hf_cache/
+transformers_cache/
+
+# ================================
+# FastAPI / Runtime
+# ================================
+.env
+.env.local
+.env.production
+
+# ================================
+# Notebooks
+# ================================
+*.ipynb_checkpoints/
+
+# ================================
+# Build / Distribution
+# ================================
+build/
+dist/
+*.tar.gz
+*.whl
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+temp/
+*.tmp
